@@ -1,2 +1,2 @@
-# js-yt
-A code repo for javascript series
+# github demo
+A code repo for github demo
